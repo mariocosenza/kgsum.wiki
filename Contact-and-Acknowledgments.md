@@ -1,4 +1,4 @@
-# Contact & Acknowledgments
+# Contact and Acknowledgments
 
 **Supervisors**: Prof. Maria Angela Pellegrino, Gabriele Tuozzo  
 **Author**: Mario Cosenza  

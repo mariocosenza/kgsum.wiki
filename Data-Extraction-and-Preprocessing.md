@@ -1,4 +1,4 @@
-# Data Extraction & Preprocessing
+# Data Extraction and Preprocessing
 
 The pipeline is fully scriptable and modular. Extraction scripts in `src/data_extraction` handle downloading and preparing Zenodo, GitHub, and LOD Cloud datasets. Supports RDF file uploads (up to 500MB) and remote SPARQL endpoints.
 

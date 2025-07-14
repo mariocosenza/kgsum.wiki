@@ -21,20 +21,4 @@ Welcome to the KGSUM project wiki. Here you’ll find information about the arch
 
 ---
 
-## Quick Links
-
-- [Overview](Overview)
-- [Architecture](Architecture)
-- [Docker Deployment](Docker-Deployment)
-- [Data Extraction & Preprocessing](Data-Extraction-and-Preprocessing)
-- [Machine Learning Pipeline](Machine-Learning-Pipeline)
-- [Configuration](Configuration)
-- [API Usage](API-Usage)
-- [Frontend](Frontend)
-- [Hardware Requirements](Hardware-Requirements)
-- [Extensibility](Extensibility)
-- [Contact & Acknowledgments](Contact-and-Acknowledgments)
-
----
-
 For questions, issues, or contributions, see [KGSUM on GitHub](https://github.com/mariocosenza/kgsum) or open an issue.
